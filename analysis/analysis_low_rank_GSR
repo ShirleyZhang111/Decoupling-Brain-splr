@@ -1,0 +1,25 @@
+% load('group_data.mat');    TC： cell[1,395] 395subjects
+% load('group_parameters_rank1.mat');   coupling parameters: U,V [379,395],379 regions 395 subjects
+
+for k = 1:395
+    data = cell2mat(TC(1,k)); 
+    hilbert_data = hilbert(zscore(data')).';
+    % hilbert_data = hilbert_data(:,101:600);
+
+    if sum(U(:,k) < 0) > sum(U(:,k) > 0)
+        U(:,k) = -U(:,k);
+        V(:,k) = -V(:,k);
+    end
+
+    p_u = U(:,k)'*real(hilbert_data);
+    p_u1 = (U(:,k)-mean(U(:,k)))'*real(hilbert_data);
+
+    data = zscore(cell2mat(TC(1,k))');
+    g = mean(data, 2); % [T x 1]
+
+
+    [r,p] = corr(g,p_u');
+    Ru(k,1) = r;
+    [r,p] = corr(g,p_u1');
+    Ru(k,2) = r;
+end
