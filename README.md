@@ -1,4 +1,4 @@
-# Decoupling whole-brain Effective Connectivity (Sparse-plus-Low-Rank Effective Connectivity)
+# Decoupling whole-brain Effective Connectivity (Sparse-plus-Low-Rank)
 
 This repository contains MATLAB code accompanying a **complex-valued generative framework** that decomposes whole-brain *effective coupling* into:
 
