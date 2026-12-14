@@ -1,9 +1,9 @@
 % Sparse-plus-low-rank model
 % This code implements the sparse-plus-low-rank model for fMRI data analysis
 
-% Load rs-fMRI signals (available datasets: HCP, HCPex, HCP-voxel, UKB)
+% Load rs-fMRI signals (available datasets: HCP, HCPex)
 data_path = './data/';
-file_name = 'HCPex_rest_data.mat';
+file_name = 'HCP_rest_data.mat';
 save_path = './results/';
 
 % Set configuration parameters for nonlinear model
