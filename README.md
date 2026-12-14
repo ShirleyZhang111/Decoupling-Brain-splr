@@ -54,7 +54,7 @@ The repository does **not** distribute the complete raw neuroimaging or third‑
 To reproduce the full results, you will need to obtain the data from the original sources and 
 respect their usage policies.
 
-However,we provide **sample data from individual subjects** (one from HCPex) to enable users to test and run the pipeline without accessing the full datasets.
+However,we provide **sample data from individual subjects** (one from HCP 379regions, one from HCPex 426regions) to enable users to test and run the pipeline without accessing the full datasets.
 
 ### Key configuration options (from the demo)
 
@@ -69,7 +69,7 @@ cfg.mu = 0.1*length(cfg.T);% sparsity penalty (larger => sparser)
 cfg.xi = 100;              % low-rank regularization weight (see code)
 
 cfg.data_path = './data/';
-cfg.file_name = 'HCPex_rest_data.mat';
+cfg.file_name = 'HCP_rest_data.mat';
 cfg.save_path = './results/';
 ```
 
