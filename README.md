@@ -43,7 +43,7 @@ demo_sparse_plus_low_rank_model.m
 
 By default, the demo loads:
 
-- `./data/HCPex_rest_data.mat` (expects a variable `TC`, shaped `[N x T]`)
+- `./data/HCP_rest_data.mat` (expects a variable `TC`, shaped `[N x T]`)
 
 and writes results to:
 
